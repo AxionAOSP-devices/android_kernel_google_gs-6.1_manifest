@@ -14,12 +14,12 @@
            sync-c="true"
            sync-j="4" />
 
-  <project path="aosp" name="AxionAOSP-devices/android_kernel_common">
+  <project path="aosp" name="AxionAOSP-devices/android_kernel_common" revision="refs/heads/lineage-23.2-6.1">
     <linkfile dest="common/build.config.constants" src="build.config.constants" />
     <linkfile dest="common/modules.bzl" src="modules.bzl" />
   </project>
   <project path="build/bazel_common_rules" name="platform/build/bazel_common_rules" remote="aosp" />
-  <project path="build/kernel" name="AxionAOSP-devices/android_build_kernel">
+  <project path="build/kernel" name="AxionAOSP-devices/android_build_kernel" revision="refs/heads/lineage-23.2-6.1">
     <linkfile dest="tools/bazel" src="kleaf/bazel.sh" />
   </project>
   <project path="external/bazel-skylib" name="platform/external/bazel-skylib" remote="aosp" />
